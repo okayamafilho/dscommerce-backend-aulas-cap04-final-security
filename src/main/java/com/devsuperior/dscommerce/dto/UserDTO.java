@@ -15,6 +15,7 @@ public class UserDTO {
     private String email;
     private String phone;
     private LocalDate birthDate;
+
     private List<String> roles = new ArrayList<>();
     
 	public UserDTO(Long id, String name, String email, String phone, LocalDate birthDate) {
@@ -31,7 +32,7 @@ public class UserDTO {
 		email = entity.getEmail();
 		phone = entity.getPhone();
 		birthDate = entity.getBirthDate();
-		for (GrantedAuthority role : entity.getAuthorities()) {
+		for (GrantedAuthority role : entity.getRoles()) {
 			roles.add(role.getAuthority());
 		}
 	}

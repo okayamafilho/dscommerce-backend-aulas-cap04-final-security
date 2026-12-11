@@ -56,7 +56,7 @@ public class UserService implements UserDetailsService {
 	
 	@Transactional(readOnly = true)
 	public UserDTO getMe() {
-		User entity = authenticated();
-		return new UserDTO(entity);
+		User user = authenticated();
+		return new UserDTO(user);
 	}
 }
