@@ -7,6 +7,9 @@ public class OrderItemDTO {
     private String name;
     private Double price;
     private Integer quantity;
+
+    public OrderItemDTO() {
+    }
     
     public OrderItemDTO(Long productId, String name, Double price, Integer quantity) {
         this.productId = productId;
@@ -36,6 +39,14 @@ public class OrderItemDTO {
 
     public Integer getQuantity() {
         return quantity;
+    }
+
+    public void setProductId(Long productId) {
+        this.productId = productId;
+    }
+
+    public void setQuantity(Integer quantity) {
+        this.quantity = quantity;
     }
 
     public Double getSubTotal() {
