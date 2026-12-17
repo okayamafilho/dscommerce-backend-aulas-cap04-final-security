@@ -6,4 +6,5 @@ import com.devsuperior.dscommerce.entities.Category;
 
 public interface CategoryRepository extends JpaRepository<Category, Long> {
 
+
 }
